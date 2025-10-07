@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name" translatable="false">HelloJava</string>
+            <string name="greeting" translatable="false">Hello, Android (Java)!</string>
+        <!-- Other strings like app_name and greeting -->
+        <plurals name="click_counter">
+            <item quantity="one">You clicked %d time</item>
+            <item quantity="other">You clicked %d times</item>
+        </plurals>
+    
+    <!-- Add these two lines -->
+    <string name="button_text" translatable="false">Click me</string>
+    <string name="click_counter_initial" translatable="false">You clicked 0 times</string>
+
+    <!-- <string name="greeting">Hello, World!</string> -->
+</resources>
